@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MindCare AI | Digital Lifestyle &amp; Mental Well-being</title>
+  <meta name="description" content="Estimate a mental health score from your lifestyle and social media habits using machine learning.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="bg" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="navbar">
+    <nav class="container nav-inner" aria-label="Main">
+      <a href="#home" class="logo"><img src="assets/icons/favicon.svg" alt="" width="32" height="32"><span>MindCare <b>AI</b></span></a>
+      <ul class="nav-links" id="navLinks"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#prediction">Prediction</a></li><li><a href="#how">How It Works</a></li><li><a href="#contact">Contact</a></li></ul>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle dark and light mode">
+          <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg>
+          <svg class="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a7 7 0 0 0 10 10Z"/></svg>
+        </button>
+        <button type="button" class="icon-btn burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="badge hero-in"><i data-lucide="sparkles"></i> Machine learning powered insights</span>
+          <h1 class="hero-in">Understand Your Digital Lifestyle. <span class="grad">Understand Your Mental Well-being.</span></h1>
+          <p class="lead hero-in">Discover how your social media habits, daily activities, sleep patterns, and stress levels relate to your predicted mental health score using machine learning.</p>
+          <div class="btn-row hero-in">
+            <a href="#prediction" class="btn btn-primary">Start Prediction <i data-lucide="arrow-right"></i></a>
+            <a href="#about" class="btn btn-ghost">Explore Features</a>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-in">
+          <div class="card dash">
+            <div class="dash-head"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span>Lifestyle signals</span></div>
+            <svg class="brain" viewBox="40 30 320 290" role="img" aria-label="Animated neural network in the shape of a brain">
+            <defs><linearGradient id="brainGrad" gradientUnits="userSpaceOnUse" x1="60" y1="60" x2="340" y2="300"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#00C9A7"/></linearGradient></defs>
+            <g><path class="draw" d="M200 70C170 45 122 55 116 92C82 94 66 130 84 156C58 178 66 224 98 232C92 268 130 298 162 282C170 306 196 306 200 288Z" pathLength="1"/><path class="draw" d="M116 92C130 112 156 108 162 128" pathLength="1"/><path class="draw" d="M84 156C112 148 132 164 128 188" pathLength="1"/><path class="draw" d="M98 232C118 214 150 220 160 244" pathLength="1"/><path class="draw" d="M200 140C176 142 164 160 170 180" pathLength="1"/><path class="draw" d="M162 282C158 262 172 250 192 252" pathLength="1"/><circle class="node" style="--d:0.0s" cx="116" cy="92" r="5"/><circle class="node" style="--d:0.3s" cx="162" cy="128" r="5"/><circle class="node" style="--d:0.6s" cx="84" cy="156" r="5"/><circle class="node" style="--d:0.8999999999999999s" cx="128" cy="188" r="5"/><circle class="node" style="--d:1.2s" cx="98" cy="232" r="5"/><circle class="node" style="--d:1.5s" cx="160" cy="244" r="5"/><circle class="node" style="--d:1.7999999999999998s" cx="170" cy="180" r="5"/><circle class="node" style="--d:2.1s" cx="200" cy="140" r="5"/></g><g transform="translate(400 0) scale(-1 1)"><path class="draw" d="M200 70C170 45 122 55 116 92C82 94 66 130 84 156C58 178 66 224 98 232C92 268 130 298 162 282C170 306 196 306 200 288Z" pathLength="1"/><path class="draw" d="M116 92C130 112 156 108 162 128" pathLength="1"/><path class="draw" d="M84 156C112 148 132 164 128 188" pathLength="1"/><path class="draw" d="M98 232C118 214 150 220 160 244" pathLength="1"/><path class="draw" d="M200 140C176 142 164 160 170 180" pathLength="1"/><path class="draw" d="M162 282C158 262 172 250 192 252" pathLength="1"/><circle class="node" style="--d:0.0s" cx="116" cy="92" r="5"/><circle class="node" style="--d:0.3s" cx="162" cy="128" r="5"/><circle class="node" style="--d:0.6s" cx="84" cy="156" r="5"/><circle class="node" style="--d:0.8999999999999999s" cx="128" cy="188" r="5"/><circle class="node" style="--d:1.2s" cx="98" cy="232" r="5"/><circle class="node" style="--d:1.5s" cx="160" cy="244" r="5"/><circle class="node" style="--d:1.7999999999999998s" cx="170" cy="180" r="5"/><circle class="node" style="--d:2.1s" cx="200" cy="140" r="5"/></g>
+          </svg>
+            <div class="signals" aria-hidden="true"><span>Sleep<i></i></span><span>Activity<i></i></span><span>Screen time<i></i></span></div>
+          </div>
+          <div class="card stat s1"><strong>12</strong><span>lifestyle inputs</span></div>
+          <div class="card stat s2"><strong>100</strong><span>decision trees</span></div>
+          <div class="card stat s3"><strong>3</strong><span>simple steps</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <h2>Your Digital Habits Matter</h2>
+          <p>MindCare AI analyzes your lifestyle and social media usage patterns and uses a trained machine learning model to estimate a mental health score.</p>
+        </header>
+        <div class="grid-3">
+        <article class="card feature" data-aos="fade-up" data-aos-delay="0">
+          <span class="icon-box"><i data-lucide="smartphone"></i></span>
+          <h3>Social Media Analysis</h3>
+          <p>Your main platform, why you use it, daily hours and how often you unlock your phone.</p>
+        </article>
+        <article class="card feature" data-aos="fade-up" data-aos-delay="70">
+          <span class="icon-box"><i data-lucide="moon"></i></span>
+          <h3>Sleep Pattern Analysis</h3>
+          <p>Hours of sleep per night, considered alongside the rest of your routine.</p>
+        </article>
+        <article class="card feature" data-aos="fade-up" data-aos-delay="140">
+          <span class="icon-box"><i data-lucide="graduation-cap"></i></span>
+          <h3>Academic Lifestyle</h3>
+          <p>Your academic level and study hours give context to your day.</p>
+        </article>
+        <article class="card feature" data-aos="fade-up" data-aos-delay="0">
+          <span class="icon-box"><i data-lucide="activity"></i></span>
+          <h3>Physical Activity</h3>
+          <p>The time you spend moving each day is one of the model inputs.</p>
+        </article>
+        <article class="card feature" data-aos="fade-up" data-aos-delay="70">
+          <span class="icon-box"><i data-lucide="gauge"></i></span>
+          <h3>Stress Level Analysis</h3>
+          <p>Your own rating of stress, from Low to Very High.</p>
+        </article>
+        <article class="card feature" data-aos="fade-up" data-aos-delay="140">
+          <span class="icon-box"><i data-lucide="sparkles"></i></span>
+          <h3>AI-Powered Prediction</h3>
+          <p>A Random Forest model combines all your answers into one estimated score.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="container">
+        <header class="section-head" data-aos="fade-up">
+          <h2>How It Works</h2>
+          <p>Three steps from your daily routine to your predicted score.</p>
+        </header>
+        <ol class="flow">
+          <li class="card" data-aos="fade-up"><span class="icon-box"><i data-lucide="clipboard-list"></i></span><small>Step 1</small><h3>Enter Your Information</h3><p>Answer 12 questions about yourself, your screen time and your wellness.</p></li>
+          <li class="card" data-aos="fade-up" data-aos-delay="120"><span class="icon-box"><i data-lucide="cpu"></i></span><small>Step 2</small><h3>AI Model Processes Your Data</h3><p>Your answers go to the prediction API, which runs the trained model.</p></li>
+          <li class="card" data-aos="fade-up" data-aos-delay="240"><span class="icon-box"><i data-lucide="line-chart"></i></span><small>Step 3</small><h3>View Your Predicted Score</h3><p>See the score returned by the model, with a summary of your inputs.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="prediction">
+      <div class="container narrow">
+        <header class="section-head" data-aos="fade-up">
+          <h2>Mental Health Prediction</h2>
+          <p>All fields are required.</p>
+        </header>
+
+        <form class="card form" id="predictForm" novalidate>
+          <ol class="steps"><li class="active" aria-current="step"><b>1</b><span>Personal</span></li><li><b>2</b><span>Digital lifestyle</span></li><li><b>3</b><span>Health &amp; wellness</span></li></ol>
+          <div class="bar" role="progressbar" aria-label="Form progress" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><i id="barFill"></i></div>
+
+          <div class="step active" data-step="0">
+            <h3 tabindex="-1">Personal Information</h3>
+            <div class="fields">
+            <div class="field" data-field="age">
+              <div class="float">
+                <input type="number" id="age" name="age" min="10" max="100" step="1" placeholder=" " inputmode="numeric" required aria-describedby="age-msg">
+                <label for="age">Age</label>
+              </div>
+              <small class="hint">10 to 100</small>
+              <p class="msg" id="age-msg" role="alert"></p>
+            </div>
+            <fieldset class="field" data-field="gender" aria-describedby="gender-msg">
+              <legend>Gender</legend>
+              <div class="chips"><label class="chip"><input type="radio" name="gender" value="Male"><span>Male</span></label><label class="chip"><input type="radio" name="gender" value="Female"><span>Female</span></label></div>
+              <p class="msg" id="gender-msg" role="alert"></p>
+            </fieldset>
+            <div class="field" data-field="country">
+              <div class="float combo">
+                <input type="text" id="country" name="country" placeholder=" " autocomplete="off" role="combobox" aria-expanded="false" aria-controls="country-list" aria-autocomplete="list" required aria-describedby="country-msg">
+                <label for="country">Country (type to search)</label>
+                <ul class="menu" id="country-list" role="listbox"></ul>
+              </div>
+              <p class="msg" id="country-msg" role="alert"></p>
+            </div>
+            <div class="field" data-field="academic_level">
+              <span class="label" id="academic_level-label">Academic Level</span>
+              <div class="select" data-name="academic_level" data-options="Undergraduate|Graduate|High School"></div>
+              <p class="msg" id="academic_level-msg" role="alert"></p>
+            </div>
+            </div>
+          </div>
+
+          <div class="step" data-step="1">
+            <h3 tabindex="-1">Digital Lifestyle</h3>
+            <div class="fields">
+            <div class="field" data-field="most_used_platform">
+              <span class="label" id="most_used_platform-label">Most Used Social Media Platform</span>
+              <div class="select" data-name="most_used_platform" data-options="Facebook|LinkedIn|Instagram|Snapchat|Twitter|YouTube|TikTok|LINE|KakaoTalk|VKontakte|WhatsApp|WeChat"></div>
+              <p class="msg" id="most_used_platform-msg" role="alert"></p>
+            </div>
+            <div class="field" data-field="purpose_of_use">
+              <span class="label" id="purpose_of_use-label">Purpose of Use</span>
+              <div class="select" data-name="purpose_of_use" data-options="Networking|Education|Entertainment|News"></div>
+              <p class="msg" id="purpose_of_use-msg" role="alert"></p>
+            </div>
+            <div class="field" data-field="avg_daily_usage_hours">
+              <div class="float">
+                <input type="number" id="avg_daily_usage_hours" name="avg_daily_usage_hours" min="0" max="24" step="any" placeholder=" " inputmode="decimal" required aria-describedby="avg_daily_usage_hours-msg">
+                <label for="avg_daily_usage_hours">Average Daily Usage Hours</label>
+              </div>
+              <small class="hint">0 to 24, decimals allowed</small>
+              <p class="msg" id="avg_daily_usage_hours-msg" role="alert"></p>
+            </div>
+            <div class="field" data-field="daily_unlocks">
+              <div class="float">
+                <input type="number" id="daily_unlocks" name="daily_unlocks" min="0" step="1" placeholder=" " inputmode="numeric" required aria-describedby="daily_unlocks-msg">
+                <label for="daily_unlocks">Daily Unlocks</label>
+              </div>
+              <small class="hint">Times you unlock your phone per day</small>
+              <p class="msg" id="daily_unlocks-msg" role="alert"></p>
+            </div>
+            </div>
+          </div>
+
+          <div class="step" data-step="2">
+            <h3 tabindex="-1">Health and Wellness</h3>
+            <div class="fields">
+            <div class="field" data-field="study_hours">
+              <div class="float">
+                <input type="number" id="study_hours" name="study_hours" min="0" max="24" step="any" placeholder=" " inputmode="decimal" required aria-describedby="study_hours-msg">
+                <label for="study_hours">Study Hours</label>
+              </div>
+              <small class="hint">Per day, 0 to 24</small>
+              <p class="msg" id="study_hours-msg" role="alert"></p>
+            </div>
+            <div class="field" data-field="physical_activity_hours">
+              <div class="float">
+                <input type="number" id="physical_activity_hours" name="physical_activity_hours" min="0" max="24" step="any" placeholder=" " inputmode="decimal" required aria-describedby="physical_activity_hours-msg">
+                <label for="physical_activity_hours">Physical Activity Hours</label>
+              </div>
+              <small class="hint">Per day, 0 to 24</small>
+              <p class="msg" id="physical_activity_hours-msg" role="alert"></p>
+            </div>
+            <div class="field" data-field="sleep_hours_per_night">
+              <div class="float">
+                <input type="number" id="sleep_hours_per_night" name="sleep_hours_per_night" min="0" max="24" step="any" placeholder=" " inputmode="decimal" required aria-describedby="sleep_hours_per_night-msg">
+                <label for="sleep_hours_per_night">Sleep Hours Per Night</label>
+              </div>
+              <small class="hint">0 to 24</small>
+              <p class="msg" id="sleep_hours_per_night-msg" role="alert"></p>
+            </div>
+            <fieldset class="field" data-field="stress_level" aria-describedby="stress_level-msg">
+              <legend>Stress Level</legend>
+              <div class="chips"><label class="chip"><input type="radio" name="stress_level" value="Low"><span>Low</span></label><label class="chip"><input type="radio" name="stress_level" value="Medium"><span>Medium</span></label><label class="chip"><input type="radio" name="stress_level" value="High"><span>High</span></label><label class="chip"><input type="radio" name="stress_level" value="Very High"><span>Very High</span></label></div>
+              <p class="msg" id="stress_level-msg" role="alert"></p>
+            </fieldset>
+            </div>
+          </div>
+
+          <div class="form-nav">
+            <button type="button" class="btn btn-ghost" id="prevBtn" hidden>Previous</button>
+            <button type="button" class="btn btn-primary" id="nextBtn">Next <i data-lucide="arrow-right"></i></button>
+            <button type="submit" class="btn btn-primary" id="submitBtn" hidden><span class="spinner" aria-hidden="true"></span><span class="btn-text">Analyze My Mental Health</span></button>
+          </div>
+          <p class="form-error" id="formError" role="alert" hidden></p>
+        </form>
+
+        <section class="card results" id="results" aria-labelledby="resultsTitle" hidden>
+          <h2 id="resultsTitle" tabindex="-1">Your AI Analysis Results</h2>
+          <div class="ring-wrap">
+            <svg viewBox="0 0 220 220" aria-hidden="true">
+              <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6C63FF"/><stop offset="1" stop-color="#00C9A7"/></linearGradient></defs>
+              <circle class="ring-track" cx="110" cy="110" r="96"/>
+              <circle class="ring-fill" id="ring" cx="110" cy="110" r="96" pathLength="1"/>
+            </svg>
+            <div class="score"><strong id="score"></strong><span>Predicted Mental Health Score</span></div>
+          </div>
+          <div class="score-band" aria-hidden="true"></div>
+          <p class="raw" id="rawScore"></p>
+          <div class="charts">
+            <figure><figcaption>Daily hours you entered</figcaption><div class="chart-box"><canvas id="hoursChart"></canvas></div></figure>
+            <figure><figcaption>Scores from this visit</figcaption><div class="chart-box"><canvas id="historyChart"></canvas></div></figure>
+          </div>
+          <p class="disclaimer"><i data-lucide="shield-check"></i> This AI-generated score is an estimate based on the provided lifestyle information. It is not a medical diagnosis or a substitute for professional mental health advice.</p>
+          <div class="btn-row center">
+            <button type="button" class="btn btn-primary" id="againBtn">Analyze Again</button>
+            <button type="button" class="btn btn-ghost" id="backBtn">Back to Form</button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a href="#home" class="logo"><img src="assets/icons/favicon.svg" alt="" width="32" height="32"><span>MindCare <b>AI</b></span></a><p>Lifestyle-based mental health score estimates, powered by machine learning.</p></div>
+      <div><h3>Explore</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#prediction">Prediction</a></li><li><a href="#how">How It Works</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h3>Contact</h3><p>Questions or feedback about this project?</p><a class="btn btn-ghost" href="mailto:your-email@example.com">Email us</a></div>
+    </div>
+    <p class="container copy">&copy; <span id="year"></span> MindCare AI. Not a medical device. If you are struggling, please reach out to a qualified professional or local emergency services.</p>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
