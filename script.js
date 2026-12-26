@@ -1,7 +1,7 @@
 /* MindCare AI: front-end logic */
 'use strict';
 
-const API_URL = 'http://127.0.0.1:8000/predict';
+const API_URL = 'https://student-mental-health-score-prediction-54qa.onrender.com';
 const TIMEOUT_MS = 20000;
 const COUNTRIES = ['Australia', 'Canada', 'France', 'Germany', 'India', 'Mexico', 'Turkey', 'UK', 'USA',
   'Argentina', 'Bangladesh', 'Brazil', 'China', 'Egypt', 'Indonesia', 'Italy', 'Japan', 'Malaysia', 'Nepal',
